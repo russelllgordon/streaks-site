@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lessonpath: Homeschool Hours Tracker for iPhone</title><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#EE8436">
-<meta name="description" content="Log homeschool hours with a tap, keep a photo portfolio, and make a year-end PDF report in seconds. No account, no ads, no tracking. Your records stay in your own iCloud.">
+<meta name="description" content="Log homeschool hours with a tap, keep a photo portfolio, and make a year-end PDF report in seconds. Works with co-op classes and any teaching style, from Classical to unschooling. No account, no ads, no tracking. Your records stay in your own iCloud.">
 <meta property="og:title" content="Lessonpath: Homeschool records in seconds, not hours">
 <meta property="og:description" content="Tap to log hours, snap work samples, and print a year-end report. Private by design: no account, no tracking.">
 <meta property="og:type" content="website">
@@ -38,12 +38,16 @@ a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
 .card p{margin:0;color:var(--sub);font-size:15px}
+.text .methods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
+.methods li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0;font-size:14px;color:var(--sub);line-height:1.35}
+.methods b{display:block;color:var(--ink);font-size:15px}
 section{margin:0 0 72px}
 .band{background:var(--soft);border-radius:24px;padding:36px 28px}
 .band p{max-width:620px}
 .center{text-align:center}.center p{margin-left:auto;margin-right:auto}
 footer{margin-top:48px;color:var(--sub);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
 footer a{color:var(--sub)}
+@media (max-width:420px){.methods{grid-template-columns:1fr}}
 @media (max-width:760px){
   .hero,.row{grid-template-columns:1fr;gap:28px}
   .row.flip .text{order:0}
@@ -74,11 +78,43 @@ footer a{color:var(--sub)}
 <div id="tour">
   <div class="row">
     <div class="text">
+      <div class="step">Start your way</div>
+      <h2>Made for how you homeschool</h2>
+      <p class="sub">Tell Lessonpath how you teach and it sets up starter subjects to match. Not sure what the labels mean? Each method comes with a short, plain explainer and a look at a typical day.</p>
+      <ul class="methods">
+        <li><b>Traditional</b>School at home, grade levels, a set schedule</li>
+        <li><b>Classical</b>Memorize, then reason, then express</li>
+        <li><b>Charlotte Mason</b>Living books, short lessons, time outdoors</li>
+        <li><b>Montessori</b>Hands-on materials, kids choose their work</li>
+        <li><b>Unschooling</b>Kids follow their interests</li>
+        <li><b>Mix, or not sure</b>A little of everything</li>
+      </ul>
+      <p class="note">You're never locked in. Switch methods, or add, hide and rename subjects, any time in Settings.</p>
+    </div>
+    <div class="phone"><img src="screens/methods.webp" width="720" height="1565" alt="Onboarding screen asking How do you homeschool, with Traditional, Classical, Charlotte Mason, Montessori and more" loading="lazy"></div>
+  </div>
+
+  <div class="row flip">
+    <div class="text">
       <div class="step">Stay balanced</div>
       <h2>Know where the hours go</h2>
       <p class="sub">See hours by subject for each kid, every week and month. Spot the subject that's falling behind before the end of the year sneaks up on you.</p>
     </div>
     <div class="phone"><img src="screens/subjects.webp" width="720" height="1565" alt="Hours by subject: math, reading, writing, science and more" loading="lazy"></div>
+  </div>
+
+  <div class="row">
+    <div class="text">
+      <div class="step">Co-op friendly</div>
+      <h2>Co-op days count too</h2>
+      <p class="sub">Mark any class on your calendar as a co-op class and add the teacher. Time logged from it is labeled co-op, so you always know how much learning happened at home and how much happened at co-op.</p>
+      <ul>
+        <li>Weekly co-op classes repeat on their own</li>
+        <li>Co-op hours get their own line in Reports</li>
+        <li>Share your co-op schedule from Settings</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="screens/coop-class.webp" width="720" height="1565" alt="New event screen with Co-op class switched on and the teacher, Mr. Bass, filled in" loading="lazy"></div>
   </div>
 
   <div class="row flip">
@@ -99,6 +135,20 @@ footer a{color:var(--sub)}
     </div>
     <div class="phone"><img src="screens/pdf-p1.webp" width="720" height="1565" alt="Year-end PDF report with hours by subject and by month" loading="lazy"></div>
   </div>
+
+  <div class="row flip">
+    <div class="text">
+      <div class="step">Starting mid-year?</div>
+      <h2>Bring the hours you've already done</h2>
+      <p class="sub">You don't have to wait for next fall. Bring in this year's hours so your totals and reports are complete from day one.</p>
+      <ul>
+        <li><b>Import a spreadsheet</b> from Excel, Numbers, Google Sheets or another app</li>
+        <li><b>Snap a photo of a paper log.</b> Your iPhone reads it and you check it before saving</li>
+        <li><b>Enter totals by subject.</b> Just the hours so far. Fastest</li>
+      </ul>
+    </div>
+    <div class="phone"><img src="screens/import.webp" width="720" height="1565" alt="Starting partway through the year screen with options to import a spreadsheet, snap a photo of a log, or enter totals by subject" loading="lazy"></div>
+  </div>
 </div>
 
 <section>
@@ -106,10 +156,12 @@ footer a{color:var(--sub)}
   <div class="grid">
     <div class="card"><h3>One-tap timers</h3><p>Start, pause and finish a subject in a tap, or add time afterward.</p></div>
     <div class="card"><h3>Every kid, their own way</h3><p>Each child gets an avatar, their own subjects and their own streak.</p></div>
-    <div class="card"><h3>Field trips and events</h3><p>Plan co-op days and outings, get reminders, and log them with photos and voice notes.</p></div>
+    <div class="card"><h3>Any teaching style</h3><p>Traditional, Classical, Charlotte Mason, Montessori, unschooling or a mix. Switch any time.</p></div>
+    <div class="card"><h3>Field trips and events</h3><p>Plan outings and activities, get reminders, and log them with photos and voice notes.</p></div>
     <div class="card"><h3>Portfolio</h3><p>Photos of their work, labeled by subject. Star the best for the report.</p></div>
-    <div class="card"><h3>Year-end PDF</h3><p>Hours by subject and month, attendance, field trips and work samples.</p></div>
     <div class="card"><h3>Catch up mid-year</h3><p>Import a spreadsheet, snap a photo of a paper log, or enter totals.</p></div>
+    <div class="card"><h3>Year-end PDF</h3><p>Hours by subject and month, attendance, field trips and work samples.</p></div>
+    <div class="card"><h3>Co-op classes</h3><p>Mark a class as co-op, add the teacher, and see co-op hours on their own line.</p></div>
   </div>
 </section>
 
