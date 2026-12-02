@@ -1,23 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" width="270" height="270">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F59A45"/>
-      <stop offset="1" stop-color="#E8752B"/>
-    </linearGradient>
-  </defs>
-  <rect width="270" height="270" rx="60" fill="url(#bg)"/>
-  <g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-    <!-- roof with chimney -->
-    <path d="M62 112 L135 50 L208 112"/>
-    <path d="M176 84 V58 H192 V98"/>
-    <!-- open book: two pages -->
-    <path d="M135 132 C112 116 82 112 52 116 V206 C82 202 112 206 135 222"/>
-    <path d="M135 132 C158 116 188 112 218 116 V206 C188 202 158 206 135 222"/>
-    <!-- outer covers -->
-    <path d="M40 126 V216 C78 212 110 216 135 232 C160 216 192 212 230 216 V126" stroke-width="7"/>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F59A45"/><stop offset="1" stop-color="#E8752B"/></linearGradient></defs><rect width="270" height="270" rx="60" fill="url(#bg)"/>
+  <g transform="translate(19 14) scale(0.12)" fill="none" stroke="#fff" stroke-width="58" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M213 785 L967 205 L1717 785"/>
+    <path d="M1258 392 V280 H1365 V482"/>
+    <path d="M430 835 L335 852 V1612 C560 1585 800 1620 930 1720 C950 1745 985 1745 1005 1720 C1135 1620 1375 1585 1600 1612 V852 L1505 835"/>
+    <path d="M967 870 C860 760 660 690 430 703 V1485 C650 1478 860 1550 967 1690 C1075 1550 1285 1478 1505 1485 V703 C1275 690 1075 760 967 870"/>
+    <path d="M752 1520 C762 1385 875 1320 948 1262 C1003 1218 992 1160 930 1115 C862 1065 800 1010 830 942 C848 903 885 880 918 858"/>
+    <path d="M1108 1580 C1058 1528 1040 1458 1085 1385 C1130 1320 1176 1268 1170 1200 C1162 1112 1080 1080 1010 1040 C942 1000 930 950 958 895"/>
   </g>
-  <!-- winding path rising from the book toward home -->
-  <path d="M112 214 C118 194 160 190 154 166 C149 148 128 146 140 128 L146 128 C138 144 166 150 168 168 C172 194 148 200 158 214 Z"
-        fill="#fff" stroke="#EE8436" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M135 212 C138 200 160 194 160 172 C160 156 142 150 143 136" fill="none" stroke="#EE8436" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/>
 </svg>
