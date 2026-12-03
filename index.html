@@ -1,11 +1,98 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lessonpath: Homeschool Hours Tracker for iPhone</title><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#EE8436">
-<meta name="description" content="Log homeschool hours with a tap, keep a photo portfolio, and make a year-end PDF report in seconds. Works with co-op classes and any teaching style, from Classical to unschooling. No account, no ads, no tracking. Your records stay in your own iCloud.">
-<meta property="og:title" content="Lessonpath: Homeschool records in seconds, not hours">
-<meta property="og:description" content="Tap to log hours, snap work samples, and print a year-end report. Private by design: no account, no tracking.">
+<title>Lessonpath: Homeschool Record Keeping App for iPhone</title><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#EE8436">
+<meta name="description" content="Lessonpath is a homeschool record keeping app for iPhone. Track hours and attendance with a tap, keep a photo portfolio, log co-op classes, and print a year-end report. No account, works offline.">
+<link rel="canonical" href="https://lessonpath.app/">
+<meta property="og:site_name" content="Lessonpath">
 <meta property="og:type" content="website">
-<meta property="og:image" content="screens/calendar.webp">
+<meta property="og:url" content="https://lessonpath.app/">
+<meta property="og:title" content="Lessonpath: Homeschool records in seconds, not hours">
+<meta property="og:description" content="Track homeschool hours and attendance with a tap, snap work samples, and print a year-end report. Private by design: no account, no ads.">
+<meta property="og:image" content="https://lessonpath.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lessonpath logo, the line Homeschool records in seconds, not hours, and an iPhone showing a month of logged school days">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Lessonpath",
+  "alternateName": "Lessonpath: Homeschool Hours",
+  "url": "https://lessonpath.app/",
+  "image": "https://lessonpath.app/icon-512.png",
+  "screenshot": "https://lessonpath.app/og-image.jpg",
+  "operatingSystem": "iOS",
+  "applicationCategory": "EducationalApplication",
+  "description": "Homeschool record keeping app for iPhone. Track hours and attendance with a tap, keep a photo portfolio of work samples, log co-op classes and field trips, and print a year-end PDF report. No account; records stay on your devices and in your own iCloud.",
+  "featureList": [
+   "Homeschool hours tracker with one-tap timers",
+   "Homeschool attendance tracking",
+   "Photo portfolio of work samples",
+   "Co-op class tracking",
+   "Field trips and events",
+   "Import past hours from a spreadsheet or a photo of a paper log",
+   "Year-end PDF report"
+  ],
+  "author": {
+   "@type": "Person",
+   "name": "Russell Gordon"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Lessonpath",
+  "url": "https://lessonpath.app/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "What homeschool records should I keep?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Most states ask for some mix of attendance (days of school), hours of instruction by subject, and samples of your kids' work. Lessonpath keeps all three as you go. Rules vary by state, so please check what yours requires."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can Lessonpath track homeschool attendance?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Lessonpath counts the days each kid attended as you log time, and the year-end PDF includes an attendance calendar along with hours by subject."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does it work for more than one child?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes. Each child gets their own avatar, subjects, streak and reports, so it works for one kid or a big family."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Will it meet my state's homeschool requirements?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "The reports are built around the records most states ask you to keep: hours, days, subjects and work samples. Lessonpath can't promise your state's rules are met, so please check your state's requirements."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Do I need an account or internet?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. There's no account and nothing to sign in to. Lessonpath works offline, and your records back up to your own iCloud."
+    }
+   }
+  ]
+ }
+]
+</script>
 <style>
 :root{--bg:#F6F8FB;--card:#fff;--ink:#16202B;--sub:#5B6472;--accent:#0F6A8C;--accent-ink:#fff;--soft:#E4F1F6;--line:#E3E7EE;--frame:#16202B;--orange:#E0742A;--orange-soft:#FDEBDD}
 @media (prefers-color-scheme:dark){:root{--bg:#0E1217;--card:#1A2028;--ink:#EEF2F6;--sub:#A3ADBA;--accent:#5CC3E6;--accent-ink:#0E1217;--soft:#16303B;--line:#2A323D;--frame:#000;--orange:#F29A55;--orange-soft:#3A2618}}
@@ -41,6 +128,7 @@ a{color:var(--accent)}
 .ic{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:11px;background:var(--c,var(--orange));flex:none}
 .ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .feat .card{background:color-mix(in srgb,var(--c) 11%,var(--card));border-color:color-mix(in srgb,var(--c) 22%,var(--card));display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:center;align-content:start}
+.qa{margin:0 0 12px;max-width:780px}.qa h3{margin:0 0 6px;font-size:19px}.qa p{font-size:16px}
 .feat .card h3{margin:0;line-height:1.25}
 .feat .card p{grid-column:1/-1;margin-top:12px}
 @media (prefers-color-scheme:dark){.feat .card{background:color-mix(in srgb,var(--c) 20%,var(--card));border-color:color-mix(in srgb,var(--c) 35%,var(--card))}}
@@ -70,9 +158,9 @@ footer a{color:var(--sub)}
 <main>
 <div class="hero">
   <div>
-    <span class="eyebrow">For homeschool families · iPhone</span>
+    <span class="eyebrow">Homeschool record keeping app · iPhone</span>
     <h1>Homeschool records in seconds, not hours.</h1>
-    <p class="sub">Tap a subject to start a timer, snap a photo of their work, and make a year-end report in one tap. Lessonpath keeps your records so you can keep teaching.</p>
+    <p class="sub">Lessonpath tracks homeschool hours and attendance as you go. Tap a subject to start a timer, snap a photo of their work, and make a year-end report in one tap. It keeps your records so you can keep teaching.</p>
     <div class="btns">
       <a class="btn primary" href="support.html#contact">Join the free beta</a>
       <a class="btn ghost" href="#tour">See how it works</a>
@@ -107,7 +195,7 @@ footer a{color:var(--sub)}
     <div class="text">
       <div class="step">Stay balanced</div>
       <h2>Know where the hours go</h2>
-      <p class="sub">See hours by subject for each kid, every week and month. Spot the subject that's falling behind before the end of the year sneaks up on you.</p>
+      <p class="sub">See homeschool hours by subject for each kid, every week and month. Spot the subject that's falling behind before the end of the year sneaks up on you.</p>
     </div>
     <div class="phone"><img src="screens/subjects.webp" width="720" height="1565" alt="Hours by subject: math, reading, writing, science and more" loading="lazy"></div>
   </div>
@@ -178,6 +266,15 @@ footer a{color:var(--sub)}
   <div class="band-head"><span class="ic"><svg><use href="#i-lock"/></svg></span><h2>Private by design</h2></div>
   <p class="sub">Your kids' records never leave your family. There's no account to create and nothing to sign in to. Records stay on your devices and back up to your own iCloud. We never see them.</p>
   <p><a href="privacy.html">Read our privacy policy</a></p>
+</section>
+
+<section id="faq">
+  <h2>Homeschool record keeping questions</h2>
+  <div class="card qa"><h3>What homeschool records should I keep?</h3><p>Most states ask for some mix of attendance (days of school), hours of instruction by subject, and samples of your kids' work. Lessonpath keeps all three as you go. Rules vary by state, so please check what yours requires.</p></div>
+  <div class="card qa"><h3>Can Lessonpath track homeschool attendance?</h3><p>Yes. Lessonpath counts the days each kid attended as you log time, and the year-end PDF includes an attendance calendar along with hours by subject.</p></div>
+  <div class="card qa"><h3>Does it work for more than one child?</h3><p>Yes. Each child gets their own avatar, subjects, streak and reports, so it works for one kid or a big family.</p></div>
+  <div class="card qa"><h3>Will it meet my state's homeschool requirements?</h3><p>The reports are built around the records most states ask you to keep: hours, days, subjects and work samples. Lessonpath can't promise your state's rules are met, so please check your state's requirements.</p></div>
+  <div class="card qa"><h3>Do I need an account or internet?</h3><p>No. There's no account and nothing to sign in to. Lessonpath works offline, and your records back up to your own iCloud.</p></div>
 </section>
 
 <section class="center">
