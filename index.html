@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en" class="no-js"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lessonpath: Homeschool Record Keeping App for iPhone</title><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#EE8436">
 <meta name="description" content="Lessonpath is a homeschool record keeping app for iPhone. Track hours and attendance with a tap, keep a photo portfolio, log co-op classes, and print a year-end report. No account, works offline.">
 <link rel="canonical" href="https://lessonpath.app/">
@@ -102,7 +102,21 @@ img{max-width:100%}
 .wrap{max-width:1040px;margin:0 auto;padding:32px 16px 64px}
 header{display:flex;align-items:center;gap:12px;margin-bottom:24px}header img{width:48px;height:48px;border-radius:12px}header img.wm{width:auto;height:30px;border-radius:0;display:block}
 header a{font-weight:900;font-size:22px;color:var(--ink);text-decoration:none}
-nav{margin-left:auto;display:flex;gap:16px;font-weight:700}nav a{color:var(--sub);text-decoration:none}nav a:hover{color:var(--ink)}
+nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-weight:700}nav a{color:var(--sub);text-decoration:none;font-size:17px}nav a:hover,nav a[aria-current]{color:var(--ink)}nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--orange-n)}
+:root{--orange-n:#E0742A}@media (prefers-color-scheme:dark){:root{--orange-n:#F29A55}}
+.menu-btn{display:none;margin-left:auto;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.menu-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}.menu-btn .x{display:none}
+.menu-btn[aria-expanded=true] .bars{display:none}.menu-btn[aria-expanded=true] .x{display:block}
+@media (max-width:760px){
+  header{position:relative;flex-wrap:nowrap;gap:10px}header>img{width:40px;height:40px;border-radius:10px}header img.wm{height:24px}
+  .js .menu-btn{display:inline-flex}
+  .js nav{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:20;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+  .js nav.open{display:flex}
+  .js nav a{padding:13px 14px;border-radius:10px;font-size:18px;color:var(--ink)}
+  .js nav a+a{border-top:1px solid var(--line);border-radius:0}
+  .js nav a[aria-current]{box-shadow:none;color:var(--orange-n)}
+  html:not(.js) header{flex-wrap:wrap}html:not(.js) nav{width:100%;margin-left:0}
+}
 h1{font-size:clamp(34px,6vw,52px);line-height:1.08;margin:8px 0 16px;font-weight:900;letter-spacing:-.01em}
 h2{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 10px;font-weight:900}
 h3{margin:0 0 6px;font-size:18px}
@@ -148,12 +162,11 @@ footer a{color:var(--sub)}
   .hero,.row{grid-template-columns:1fr;gap:28px}
   .row.flip .text{order:0}
   .phone{max-width:260px}
-  header{flex-wrap:wrap}nav{gap:14px;font-size:15px;width:100%;margin-left:0}
 }
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet"></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/><line x1="10" x2="8" y1="9" y2="9"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol></svg>
 <div class="wrap">
-<header><img src="logo.png" alt=""><a href="./" class="brand"><picture><source srcset="wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="wordmark-light.svg" alt="Lessonpath"></picture></a><nav><a href="#tour">How it works</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<header><img src="logo.png" alt=""><a href="./" class="brand"><picture><source srcset="wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="wordmark-light.svg" alt="Lessonpath"></picture></a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="site-nav" aria-label="Main"><a href="#tour">How it works</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header>
 
 <main>
 <div class="hero">
@@ -286,4 +299,5 @@ footer a{color:var(--sub)}
 
 <footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="partners.html">Partners</a></footer></div>
 <script data-goatcounter="https://streakshours.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;function s(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(e){e.stopPropagation();s(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});document.addEventListener('click',function(e){if(!n.contains(e.target))s(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'){s(false);b.focus()}})})();</script>
 </body></html>
