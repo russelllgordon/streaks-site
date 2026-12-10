@@ -157,6 +157,11 @@ section{margin:0 0 72px}
 .center{text-align:center}.center p{margin-left:auto;margin-right:auto}
 footer{margin-top:48px;color:var(--sub);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
 footer a{color:var(--sub)}
+.nl{max-width:620px;margin:0 auto}.nl-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.nl-row input{flex:1 1 220px;min-width:0;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}.nl-row input:focus{outline:none;border-color:var(--accent)}
+.nl-form{position:relative}.nl-form button{border:0;cursor:pointer;font:inherit;font-weight:800}.nl-form button:disabled{opacity:.6}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.nl-msg{min-height:1.4em;margin:8px 0 0;font-weight:700;font-size:15px}.nl-msg.ok{color:var(--accent)}.nl-msg.err{color:#C0392B}
+@media (prefers-color-scheme:dark){.nl-msg.err{color:#FF8A7A}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:420px){.text .methods{grid-template-columns:1fr}}
 @media (max-width:760px){
   .hero,.row{grid-template-columns:1fr;gap:28px}
@@ -290,6 +295,18 @@ footer a{color:var(--sub)}
   <div class="card qa"><h3>Do I need an account or internet?</h3><p>No. There's no account and nothing to sign in to. Lessonpath works offline, and your records back up to your own iCloud.</p></div>
 </section>
 
+<section class="center nl" id="newsletter">
+  <h2>Free tips and printables by email</h2>
+  <p class="sub">One short email every other week: a record-keeping tip, a free printable, and Lessonpath news.</p>
+  <form class="nl-form" data-source="home-page" novalidate>
+    <label for="nl-email" class="vh">Email address</label>
+    <div class="nl-row"><input id="nl-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><button type="submit" class="btn primary">Sign me up</button></div>
+    <input class="nl-hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="nl-msg" role="status" aria-live="polite"></p>
+    <p class="note">For parents and teachers. Unsubscribe anytime. The app itself still collects nothing. <a href="privacy.html#newsletter">How we handle your email</a>.</p>
+  </form>
+</section>
+
 <section class="center">
   <h2>Built with homeschool families</h2>
   <p class="sub">Lessonpath is in beta testing now, and parents' feedback shapes every update. Try it free on TestFlight and tell us what would make your days easier.</p>
@@ -297,7 +314,8 @@ footer a{color:var(--sub)}
 </section>
 </main>
 
-<footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="partners.html">Partners</a></footer></div>
+<footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="partners.html">Partners</a><a href="newsletter.html">Newsletter</a></footer></div>
+<script src="newsletter.js" defer></script>
 <script data-goatcounter="https://streakshours.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;function s(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(e){e.stopPropagation();s(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});document.addEventListener('click',function(e){if(!n.contains(e.target))s(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'){s(false);b.focus()}})})();</script>
 </body></html>
