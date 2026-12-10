@@ -1,4 +1,4 @@
-/* Shared site header: logo, wordmark, nav and phone menu. Used by every page so the header looks the same everywhere. */
+/* Shared site header and footer. Every page uses this file so they look the same everywhere. */
 .site-head{max-width:1040px;margin:0 auto;padding:32px 16px 0}
 .site-head+.wrap{padding-top:0}
 .site-head header{display:flex;align-items:center;gap:12px;margin-bottom:24px}header img{width:48px;height:48px;border-radius:12px}header img.wm{width:auto;height:30px;border-radius:0;display:block}
@@ -18,3 +18,6 @@ nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-weight:700}na
   .js nav a[aria-current]{box-shadow:none;color:var(--orange-n)}
   html:not(.js) header{flex-wrap:wrap}html:not(.js) nav{width:100%;margin-left:0}
 }
+.site-foot{max-width:1040px;margin:0 auto;padding:0 16px 40px}
+.site-foot footer{margin:0;padding-top:24px;border-top:1px solid var(--line);color:var(--sub);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
+.site-foot footer a{color:var(--sub)}
