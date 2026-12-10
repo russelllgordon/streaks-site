@@ -16,23 +16,6 @@
 @media (prefers-color-scheme:dark){:root{--bg:#0E1217;--card:#1A2028;--ink:#EEF2F6;--sub:#A3ADBA;--accent:#5CC3E6;--line:#2A323D}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,-apple-system,sans-serif}
 .wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px}
-header{display:flex;align-items:center;gap:12px;margin-bottom:24px}header img{width:48px;height:48px;border-radius:12px}header img.wm{width:auto;height:30px;border-radius:0;display:block}
-header a{font-weight:900;font-size:22px;color:var(--ink);text-decoration:none}
-nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-weight:700}nav a{color:var(--sub);text-decoration:none;font-size:17px}nav a:hover,nav a[aria-current]{color:var(--ink)}nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--orange-n)}
-:root{--orange-n:#E0742A}@media (prefers-color-scheme:dark){:root{--orange-n:#F29A55}}
-.menu-btn{display:none;margin-left:auto;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
-.menu-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}.menu-btn .x{display:none}
-.menu-btn[aria-expanded=true] .bars{display:none}.menu-btn[aria-expanded=true] .x{display:block}
-@media (max-width:760px){
-  header{position:relative;flex-wrap:nowrap;gap:10px}header>img{width:40px;height:40px;border-radius:10px}header img.wm{height:24px}
-  .js .menu-btn{display:inline-flex}
-  .js nav{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;z-index:20;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.18)}
-  .js nav.open{display:flex}
-  .js nav a{padding:13px 14px;border-radius:10px;font-size:18px;color:var(--ink)}
-  .js nav a+a{border-top:1px solid var(--line);border-radius:0}
-  .js nav a[aria-current]{box-shadow:none;color:var(--orange-n)}
-  html:not(.js) header{flex-wrap:wrap}html:not(.js) nav{width:100%;margin-left:0}
-}
 h1{font-size:40px;line-height:1.15;margin:8px 0 12px;font-weight:900}h2{font-size:24px;margin:36px 0 8px;font-weight:900}
 p,li{color:var(--ink)}.sub{color:var(--sub);font-size:19px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:14px 0}
@@ -48,8 +31,8 @@ a{color:var(--accent)}footer{margin-top:48px;color:var(--sub);font-size:14px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.note{color:var(--sub);font-size:14px;margin:6px 0 0}
 .card ul{margin:6px 0 0;padding-left:20px;color:var(--sub);font-size:15px}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet"></head><body><div class="wrap">
-<header><img src="logo.png" alt=""><a href="./" class="brand"><picture><source srcset="wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="wordmark-light.svg" alt="Lessonpath"></picture></a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="site-nav" aria-label="Main"><a href="./#tour">How it works</a><a href="support.html">Support</a><a href="whats-new.html">What's new</a><a href="privacy.html">Privacy</a></nav></header>
+<link rel="stylesheet" href="site-header.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet"></head><body><div class="site-head"><header><img src="logo.png" alt=""><a href="./" class="brand"><picture><source srcset="wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="wordmark-light.svg" alt="Lessonpath"></picture></a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="site-nav" aria-label="Main"><a href="./#tour">How it works</a><a href="support.html">Support</a><a href="whats-new.html">What's new</a><a href="privacy.html">Privacy</a></nav></header></div><div class="wrap">
 
 <h1>Homeschool records, made easier</h1>
 <p class="sub">One short email every other week with a record-keeping tip, a free printable, and news about Lessonpath. Written for parents and teachers.</p>
@@ -74,5 +57,5 @@ a{color:var(--accent)}footer{margin-top:48px;color:var(--sub);font-size:14px}
 <footer>© 2026 Russell Gordon · Lessonpath: Homeschool Hours · <a href="homeschool-groups.html">Find groups</a> · <a href="partners.html">Partners</a> · <a href="newsletter.html">Newsletter</a> · <a href="whats-new.html">What's new</a></footer></div>
 <script src="newsletter.js" defer></script>
 <script data-goatcounter="https://streakshours.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script>(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n)return;function s(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}b.addEventListener('click',function(e){e.stopPropagation();s(!n.classList.contains('open'))});n.addEventListener('click',function(e){if(e.target.closest('a'))s(false)});document.addEventListener('click',function(e){if(!n.contains(e.target))s(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape'){s(false);b.focus()}})})();</script>
+<script src="site-menu.js"></script>
 </body></html>
