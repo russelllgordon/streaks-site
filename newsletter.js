@@ -2,9 +2,10 @@
    Paste the form's action URL below: in MailerLite, Forms > Embedded forms >
    (the Lessonpath form) > Overview > Embed > HTML code, copy the action="..." value.
    It looks like https://assets.mailerlite.com/jsonp/<account id>/forms/<form id>/subscribe
+   Lessonpath form: "Lessonpath site signup (embedded)", group "Lessonpath Newsletter", double opt-in.
    This URL is public by design. Never put a MailerLite API key in this file. */
 (function(){
-  var MAILERLITE_FORM_ACTION = "";
+  var MAILERLITE_FORM_ACTION = "https://assets.mailerlite.com/jsonp/2245416/forms/206593741476070760/subscribe";
   document.querySelectorAll('form.nl-form').forEach(function(f){
     var msg = f.querySelector('.nl-msg'), btn = f.querySelector('button'), input = f.querySelector('input[type=email]');
     function say(t, ok){ msg.textContent = t; msg.className = 'nl-msg ' + (ok ? 'ok' : 'err'); }
