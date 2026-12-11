@@ -20,16 +20,31 @@
       if (f.querySelector('.nl-hp').value) return; // bot trap
       if (!MAILERLITE_FORM_ACTION) { say('Sign-up opens in a few days. Please check back soon!', true); return; }
       btn.disabled = true; say('Signing you up…', true);
-      var data = new URLSearchParams();
-      data.append('fields[email]', email);
-      data.append('fields[signup_source]', f.getAttribute('data-source') || 'website');
-      data.append('ml-submit', '1');
-      data.append('anticsrf', 'true');
-      fetch(MAILERLITE_FORM_ACTION, { method: 'POST', body: data })
-        .then(function(r){ return r.json(); })
-        .then(function(j){ if (j && j.success) done(); else throw new Error('rejected'); })
+      function send(withSource){
+        var data = new URLSearchParams();
+        data.append('fields[email]', email);
+        if (withSource) data.append('fields[signup_source]', f.getAttribute('data-source') || 'website');
+        data.append('ml-submit', '1');
+        data.append('anticsrf', 'true');
+        return fetch(MAILERLITE_FORM_ACTION, { method: 'POST', body: data }).then(function(r){ return r.json(); });
+      }
+      function rejected(j){
+        var e = new Error('rejected'); e.ml = j; return e;
+      }
+      send(true)
+        .then(function(j){
+          if (j && j.success) return j;
+          // MailerLite can refuse a field the form doesn't have. Try once with the email alone.
+          if (window.console) console.warn('MailerLite refused the sign-up:', JSON.stringify(j));
+          return send(false).then(function(j2){
+            if (j2 && j2.success) return j2;
+            if (window.console) console.warn('MailerLite refused the email-only sign-up too:', JSON.stringify(j2));
+            throw rejected(j2);
+          });
+        })
+        .then(function(){ done(); })
         .catch(function(err){
-          if (err && err.message === 'rejected') { say('That email was not accepted. Please check it and try again.'); return; }
+          if (err && err.message === 'rejected') { say('Sign-up didn\'t go through. Please check the address and try again.'); return; }
           // The reply couldn't be read (MailerLite may not allow it cross-site), but a
           // simple form POST still reaches MailerLite. Only report failure when offline.
           if (navigator.onLine === false) say('You seem to be offline. Please try again when you\'re connected.');
