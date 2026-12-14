@@ -131,7 +131,9 @@ a{color:var(--accent)}
 @media (prefers-color-scheme:dark){.feat .card{background:color-mix(in srgb,var(--c) 20%,var(--card));border-color:color-mix(in srgb,var(--c) 35%,var(--card))}}
 .band-head{display:flex;align-items:center;gap:14px;margin-bottom:10px}.band-head .ic{--c:#0F6A8C}.band-head h2{margin:0}
 .text .methods{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 4px;padding:0;list-style:none}
-.methods li{display:grid;grid-template-columns:32px 1fr;column-gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:0;font-size:14px;color:var(--sub);line-height:1.35}
+.methods li{margin:0;padding:0}
+.methods a{display:grid;grid-template-columns:32px 1fr 10px;column-gap:10px;align-items:center;height:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:14px;color:var(--sub);line-height:1.35;text-decoration:none;font-weight:400}
+.methods a:hover{border-color:var(--orange-n)}.methods a i{font-style:normal;font-weight:900;color:var(--orange-n);font-size:18px}
 .methods b{display:block;color:var(--ink);font-size:15px}
 .methods img{width:32px;height:32px;display:block}
 section{margin:0 0 72px}
@@ -178,14 +180,14 @@ section{margin:0 0 72px}
       <h2>Made for how you homeschool</h2>
       <p class="sub">Tell Lessonpath how you teach and it sets up starter subjects to match. Not sure what the labels mean? Each method comes with a short, plain explainer and a look at a typical day.</p>
       <ul class="methods">
-        <li><img src="icons/methods/traditional.png" width="32" height="32" alt=""><span><b>Traditional</b>School at home, grade levels, a set schedule</span></li>
-        <li><img src="icons/methods/classical.png" width="32" height="32" alt=""><span><b>Classical</b>Memorize, then reason, then express</span></li>
-        <li><img src="icons/methods/charlotte-mason.png" width="32" height="32" alt=""><span><b>Charlotte Mason</b>Living books, short lessons, time outdoors</span></li>
-        <li><img src="icons/methods/montessori.png" width="32" height="32" alt=""><span><b>Montessori</b>Hands-on materials, kids choose their work</span></li>
-        <li><img src="icons/methods/unschooling.png" width="32" height="32" alt=""><span><b>Unschooling</b>Kids follow their interests</span></li>
-        <li><img src="icons/methods/mix.png" width="32" height="32" alt=""><span><b>Mix, or not sure</b>A little of everything</span></li>
+        <li><a href="traditional-homeschooling.html"><img src="icons/methods/traditional.png" width="32" height="32" alt=""><span><b>Traditional</b>School at home, grade levels, a set schedule</span><i aria-hidden="true">›</i></a></li>
+        <li><a href="classical-homeschooling.html"><img src="icons/methods/classical.png" width="32" height="32" alt=""><span><b>Classical</b>Memorize, then reason, then express</span><i aria-hidden="true">›</i></a></li>
+        <li><a href="charlotte-mason-homeschooling.html"><img src="icons/methods/charlotte-mason.png" width="32" height="32" alt=""><span><b>Charlotte Mason</b>Living books, short lessons, time outdoors</span><i aria-hidden="true">›</i></a></li>
+        <li><a href="montessori-homeschooling.html"><img src="icons/methods/montessori.png" width="32" height="32" alt=""><span><b>Montessori</b>Hands-on materials, kids choose their work</span><i aria-hidden="true">›</i></a></li>
+        <li><a href="unschooling.html"><img src="icons/methods/unschooling.png" width="32" height="32" alt=""><span><b>Unschooling</b>Kids follow their interests</span><i aria-hidden="true">›</i></a></li>
+        <li><a href="eclectic-homeschooling.html"><img src="icons/methods/mix.png" width="32" height="32" alt=""><span><b>Mix, or not sure</b>A little of everything</span><i aria-hidden="true">›</i></a></li>
       </ul>
-      <p class="note">You're never locked in. Switch methods, or add, hide and rename subjects, any time in Settings.</p>
+      <p class="note">Tap a method for a plain-English guide, or <a href="curriculum-quiz.html">take the 2-minute quiz</a> to see which fits. You're never locked in. Switch methods, or add, hide and rename subjects, any time in Settings.</p>
     </div>
     <div class="phone"><img src="screens/methods.webp" width="720" height="1565" alt="Charlotte Mason method page explaining what it is, a typical day, and its starter subjects" loading="lazy"></div>
   </div>
@@ -296,7 +298,7 @@ section{margin:0 0 72px}
 </main>
 
 </div>
-<div class="site-foot"><footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="new-to-homeschooling.html">New to homeschooling</a><a href="state-homeschool-resources.html">State resources</a><a href="homeschool-groups.html">Find groups</a><a href="printables.html">Free printables</a><a href="curriculum-quiz.html">Curriculum quiz</a><a href="homeschool-laws-by-state.html">State laws</a><a href="how-to-start-homeschooling.html">Start homeschooling</a><a href="homeschool-official-links.html">Official links</a><a href="partners.html">Partners</a><a href="newsletter.html">Newsletter</a><a href="whats-new.html">What's new</a></footer></div>
+<div class="site-foot"><footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="new-to-homeschooling.html">New to homeschooling</a><a href="state-homeschool-resources.html">State resources</a><a href="homeschool-groups.html">Find groups</a><a href="printables.html">Free printables</a><a href="curriculum-quiz.html">Curriculum quiz</a><a href="homeschool-methods.html">Homeschool methods</a><a href="homeschool-laws-by-state.html">State laws</a><a href="how-to-start-homeschooling.html">Start homeschooling</a><a href="homeschool-official-links.html">Official links</a><a href="partners.html">Partners</a><a href="newsletter.html">Newsletter</a><a href="whats-new.html">What's new</a></footer></div>
 <script src="newsletter.js" defer></script>
 <script data-goatcounter="https://streakshours.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="site-menu.js"></script>
