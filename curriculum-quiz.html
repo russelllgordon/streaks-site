@@ -1,0 +1,165 @@
+<!doctype html><html lang="en" class="no-js"><head><script>document.documentElement.className="js"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homeschool Curriculum Quiz: Find Your Style | Lessonpath</title><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#EE8436">
+<meta name="description" content="Free 2-minute homeschool curriculum quiz. Find your family's teaching style (structured, classical, Charlotte Mason or unschooling) and what to look for.">
+<link rel="canonical" href="https://lessonpath.app/curriculum-quiz.html">
+<meta property="og:site_name" content="Lessonpath"><meta property="og:type" content="article"><meta property="og:url" content="https://lessonpath.app/curriculum-quiz.html">
+<meta property="og:title" content="Homeschool curriculum quiz: what's your teaching style?"><meta property="og:description" content="Free 2-minute homeschool curriculum quiz. Find your family's teaching style (structured, classical, Charlotte Mason or unschooling) and what to look for.">
+<meta property="og:image" content="https://lessonpath.app/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><style>
+:root{--bg:#F6F8FB;--card:#fff;--ink:#16202B;--sub:#5B6472;--accent:#0F6A8C;--line:#E3E7EE}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1217;--card:#1A2028;--ink:#EEF2F6;--sub:#A3ADBA;--accent:#5CC3E6;--line:#2A323D}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito",system-ui,-apple-system,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:40px;line-height:1.15;margin:8px 0 12px;font-weight:900}h2{font-size:24px;margin:36px 0 8px;font-weight:900}
+p,li{color:var(--ink)}.sub{color:var(--sub);font-size:19px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.grid .card{margin:0}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--sub);font-size:15px}
+a{color:var(--accent)}.btn{display:inline-block;font-weight:800;padding:13px 22px;border-radius:14px;text-decoration:none}.btn.primary{background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#0E1217}}
+.nl-row{display:flex;gap:10px;flex-wrap:wrap}.nl-row input{flex:1 1 220px;min-width:0;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}.nl-row input:focus{outline:none;border-color:var(--accent)}
+.nl-form{position:relative}.nl-form button{border:0;cursor:pointer;font:inherit;font-weight:800}.nl-form button:disabled{opacity:.6}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.nl-msg{min-height:1.4em;margin:8px 0 0;font-weight:700;font-size:15px}.nl-msg.ok{color:var(--accent)}.nl-msg.err{color:#C0392B}
+@media (prefers-color-scheme:dark){.nl-msg.err{color:#FF8A7A}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.note{color:var(--sub);font-size:14px;margin:6px 0 0}
+.card ul{margin:6px 0 0;padding-left:20px;color:var(--sub);font-size:15px}
+.small{color:var(--sub);font-size:14px}
+.quiz,.result{margin-top:22px}
+.qhead{display:flex;align-items:center;gap:14px;color:var(--sub);font-weight:800;font-size:15px}
+.bar{flex:1;height:10px;border-radius:6px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--orange-n);border-radius:6px;transition:width .25s}
+.quiz h2{font-size:26px;line-height:1.25;margin:18px 0 14px}.quiz h2:focus,.result h2:focus{outline:none}
+.opts{display:grid;gap:12px}
+.opt{display:flex;align-items:flex-start;gap:14px;width:100%;text-align:left;font:inherit;font-weight:700;font-size:18px;line-height:1.35;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer;transition:border-color .15s,transform .1s}
+.opt:hover{border-color:var(--orange-n)}.opt:focus-visible{outline:3px solid var(--orange-n);outline-offset:2px}.opt:active{transform:scale(.99)}
+.opt.sel{border-color:var(--orange-n);background:color-mix(in srgb,var(--orange-n) 10%,var(--card))}
+.opt b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--orange-n);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:15px}
+@media (prefers-color-scheme:dark){.opt b{color:#0E1217}}
+.qnav{margin-top:16px;min-height:28px}
+.link{background:none;border:0;padding:0;font:inherit;font-weight:800;color:var(--accent);cursor:pointer;text-decoration:underline}
+.kicker{margin:0;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;color:var(--orange-n)}
+.result>h2:first-of-type{font-size:32px;line-height:1.2;margin:4px 0 8px}
+.style{border-left:6px solid var(--orange-n)}
+.style .tag{margin:0 0 8px;color:var(--sub);font-size:15px;font-weight:700}
+.style dl{margin:10px 0 0}.style dt{font-weight:900;font-size:15px;margin-top:10px}.style dd{margin:2px 0 0;color:var(--sub);font-size:15px}
+.style .srch{font-style:italic}
+.rbars{display:grid;gap:8px;margin-top:6px}
+.rb{display:grid;grid-template-columns:150px 1fr 24px;gap:10px;align-items:center;font-size:15px;font-weight:700}
+.rb .t{height:12px;border-radius:6px;background:var(--line);overflow:hidden}.rb .t i{display:block;height:100%;background:var(--orange-n)}
+.rb .n{text-align:right;color:var(--sub)}
+@media (max-width:480px){.rb{grid-template-columns:110px 1fr 20px;font-size:14px}.quiz h2{font-size:22px}.opt{font-size:17px;padding:14px}}
+.tips{padding-left:22px}.tips li{margin:0 0 8px}
+.lead-card{border-color:var(--orange-n)}
+.cta{margin-top:12px!important}.btn.ghost{background:none;border:2px solid var(--accent);color:var(--accent);cursor:pointer;font:inherit;font-weight:800;padding:11px 20px}
+.ask{background:var(--bg);border:2px dashed var(--orange-n);border-radius:12px;padding:12px 14px;margin-top:8px!important;color:var(--ink)!important}
+.again{margin-top:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.faq h3{margin:18px 0 4px;font-size:18px}.faq p{margin:0;color:var(--sub)}
+</style>
+<link rel="stylesheet" href="site.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lessonpath", "item": "https://lessonpath.app/"}, {"@type": "ListItem", "position": 2, "name": "New to homeschooling", "item": "https://lessonpath.app/new-to-homeschooling.html"}, {"@type": "ListItem", "position": 3, "name": "Curriculum quiz", "item": "https://lessonpath.app/curriculum-quiz.html"}]}, {"@type": "WebPage", "name": "Homeschool curriculum quiz: what's your teaching style?", "url": "https://lessonpath.app/curriculum-quiz.html", "description": "Free 2-minute homeschool curriculum quiz. Find your family's teaching style (structured, classical, Charlotte Mason or unschooling) and what to look for.", "isPartOf": {"@type": "WebSite", "name": "Lessonpath", "url": "https://lessonpath.app/"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the main homeschool teaching styles?", "acceptedAnswer": {"@type": "Answer", "text": "The quiz covers four: structured or traditional (\"school at home\"), classical, Charlotte Mason, and unschooling or interest-led learning. Montessori and unit studies fit with the hands-on, interest-led style. Mixing styles is called eclectic homeschooling, and it's the most common."}}, {"@type": "Question", "name": "Which homeschool curriculum is best?", "acceptedAnswer": {"@type": "Answer", "text": "There's no single best curriculum, only the best fit for your kid, your teaching style and your budget. Lessonpath doesn't sell, rank or recommend any curriculum. Use your quiz result to narrow the list, then try free sample lessons."}}, {"@type": "Question", "name": "Can I use a different style for each child or subject?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Many families use a structured math program, read-alouds for history and a hands-on science kit. Each kid can need something different, too."}}, {"@type": "Question", "name": "Is my quiz answer saved anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The quiz runs only in your browser. Nothing you pick is stored or sent, and there's no sign-up."}}]}]}</script>
+</head><body><div class="site-head"><header><img src="logo.png" alt=""><a href="./" class="brand"><picture><source srcset="wordmark-dark.svg" media="(prefers-color-scheme: dark)"><img class="wm" src="wordmark-light.svg" alt="Lessonpath"></picture></a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><svg class="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="site-nav" aria-label="Main"><a href="new-to-homeschooling.html" aria-current="page">Start homeschooling</a><a href="state-homeschool-resources.html">State resources</a><a href="homeschool-groups.html">Find groups</a><a href="printables.html">Printables</a><a href="./#tour">How it works</a></nav></header></div><div class="wrap">
+<h1>Homeschool curriculum quiz: what's your teaching style?</h1>
+<p class="sub">Six quick questions, about 2 minutes. You'll see which homeschool style fits your family, what kind of curriculum to look for, and what to watch out for.</p>
+<p class="small">Nothing you tap is saved or sent anywhere. Lessonpath doesn't sell or recommend any curriculum. This quiz points you to a style, then you choose.</p>
+
+<noscript><div class="card"><h3>This quiz needs JavaScript</h3><p>You can do the same quiz on paper instead: <a href="printables/lessonpath-how-to-choose-homeschool-curriculum.pdf">download the free curriculum guide (PDF)</a>.</p></div></noscript>
+
+<section id="quiz" class="quiz" aria-live="polite" hidden>
+  <div class="qhead"><span id="qcount">Question 1 of 6</span><div class="bar" aria-hidden="true"><i id="qbar"></i></div></div>
+  <h2 id="qtext" tabindex="-1"></h2>
+  <div id="qopts" class="opts" role="group" aria-labelledby="qtext"></div>
+  <div class="qnav"><button type="button" id="back" class="link">← Back</button></div>
+</section>
+
+<section id="result" class="result" hidden>
+  <p class="kicker">Your result</p>
+  <h2 id="rtitle" tabindex="-1"></h2>
+  <p id="rsum" class="sub"></p>
+  <div id="rcards"></div>
+  <div class="card"><h3>Your answers</h3><div id="rbars" class="rbars"></div><p class="note">Most families are a mix. That style has a name too: eclectic. Pick each subject on its own, and each kid can need something different.</p></div>
+  <h2>Where to start</h2>
+  <ol class="tips">
+    <li><b>Math and reading first.</b> These build year on year, so they're worth the most research. Everything else can be simple at first.</li>
+    <li><b>Use placement tests.</b> Most publishers offer free ones online. Place by what your kid knows, not their grade.</li>
+    <li><b>Try before you buy.</b> Do a few free sample lessons with your kid before paying.</li>
+    <li><b>Give it 4 to 6 weeks.</b> Every new program feels awkward at first. Switching mid-year is OK, not failure.</li>
+  </ol>
+  <div class="card lead-card"><h3>Next: compare your options side by side</h3><p>The free printable has this quiz, a 15-point checklist to score up to 3 curriculum choices, where to find honest reviews and used copies, and a page to write down your plan.</p><p class="cta"><a class="btn primary" href="printables/lessonpath-how-to-choose-homeschool-curriculum.pdf" download>Download the free guide (PDF)</a></p></div>
+  <div class="card"><h3>Kid who learns differently?</h3><p>ADHD, autism, dyslexia, can't sit still, or way ahead: many families mix styles, with short lessons, hands-on materials and pacing by mastery, not grade. See <a href="printables/lessonpath-curriculum-for-kids-who-learn-differently.pdf">Choosing curriculum for kids who learn differently (free PDF)</a>.</p></div>
+  <div class="card"><h3>Asking in a Facebook group?</h3><p>Copy this so you get useful answers:</p><p id="askline" class="ask"></p><p class="cta"><button type="button" id="copyask" class="btn ghost">Copy text</button></p></div>
+  <div class="card"><h3>Picked your curriculum? Track it in seconds.</h3><p>Lessonpath logs school days and hours for each kid and each subject with a tap, a voice note or a photo, and builds your year-end report for you. No account needed.</p><p class="cta"><a class="btn primary" href="./">See how Lessonpath works</a></p></div>
+  <p class="again"><button type="button" id="share" class="btn ghost">Share this quiz</button> <button type="button" id="restart" class="link">Take the quiz again</button></p>
+  <p id="sharemsg" class="note" role="status"></p>
+</section>
+
+<div class="faq"><h2>Common questions</h2>
+<h3>What are the main homeschool teaching styles?</h3><p>The quiz covers four: structured or traditional ("school at home"), classical, Charlotte Mason, and unschooling or interest-led learning. Montessori and unit studies fit with the hands-on, interest-led style. Mixing styles is called eclectic homeschooling, and it's the most common.</p>
+<h3>Which homeschool curriculum is best?</h3><p>There's no single best curriculum, only the best fit for your kid, your teaching style and your budget. Lessonpath doesn't sell, rank or recommend any curriculum. Use your quiz result to narrow the list, then try free sample lessons.</p>
+<h3>Can I use a different style for each child or subject?</h3><p>Yes. Many families use a structured math program, read-alouds for history and a hands-on science kit. Each kid can need something different, too.</p>
+<h3>Is my quiz answer saved anywhere?</h3><p>No. The quiz runs only in your browser. Nothing you pick is stored or sent, and there's no sign-up.</p>
+</div>
+<p class="small" style="margin-top:22px">More help: <a href="new-to-homeschooling.html">New to homeschooling? Start here</a> · <a href="printables.html">All free printables</a> · <a href="homeschool-groups.html">Find homeschool groups</a>. Lessonpath isn't paid by, or affiliated with, any curriculum company.</p>
+
+</div>
+<div class="site-foot"><footer><span>© 2026 Russell Gordon · Lessonpath: Homeschool Hours</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="new-to-homeschooling.html">New to homeschooling</a><a href="state-homeschool-resources.html">State resources</a><a href="homeschool-groups.html">Find groups</a><a href="printables.html">Free printables</a><a href="curriculum-quiz.html">Curriculum quiz</a><a href="homeschool-laws-by-state.html">State laws</a><a href="how-to-start-homeschooling.html">Start homeschooling</a><a href="homeschool-official-links.html">Official links</a><a href="partners.html">Partners</a><a href="newsletter.html">Newsletter</a><a href="whats-new.html">What's new</a></footer></div>
+<script data-goatcounter="https://streakshours.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site-menu.js"></script>
+<script>
+(function(){
+// Runs only in the browser. Nothing is stored or sent, except one anonymous
+// GoatCounter event ("quiz finished" + style letters) so we can count completions.
+var Q=[
+ ["A great school day at our house looks like…",["A clear schedule and a checklist we finish","Reading, memorizing and talking about big ideas","Short lessons, good books and time outside","Following whatever my kid is curious about"]],
+ ["My child learns best when…",["The steps are clear and there's practice","They can memorize, debate and ask “why?”","They hear a great story or see it for real","They build, move or make something"]],
+ ["How much prep time do I want each day?",["Almost none: open the book and go","Some: I like learning alongside them","A little: mostly choosing good books","I don't mind planning projects"]],
+ ["I feel most confident when…",["The curriculum (or a video) teaches it for me","We dig into history, language and classics","I'm reading aloud and we're talking it over","We're doing hands-on projects and field trips"]],
+ ["How important is matching public-school grade levels?",["Very: we might go back to school","Somewhat","Not much","Not at all"]],
+ ["When a lesson isn't working, I would rather…",["Stick with the plan and push through","Slow down and go deeper","Switch to a different book","Drop it and try a new project"]]
+];
+var S=[
+ {n:"Structured",t:"Traditional, “school at home”",f:"Daily lesson plans, workbooks and tests, grade by grade.",l:"All-in-one “boxed” sets, workbooks with answer keys, video or online courses, teacher's guides with day-by-day plans.",s:"“open and go homeschool curriculum”, “boxed homeschool curriculum 3rd grade”",w:"Too many worksheets. Skip busywork your kid has already mastered."},
+ {n:"Classical",t:"Great books, memory work, logic",f:"Memorizing facts when young, then reasoning and debate as kids grow. History is often taught in order, start to finish.",l:"Classical programs, history “spines” with reading lists, memory work, grammar and Latin.",s:"“classical homeschool curriculum”, “classical memory work”",w:"Doing too much too young. Start light and add."},
+ {n:"Charlotte Mason",t:"Living books, nature, short lessons",f:"Real books instead of textbooks, kids telling back what they read, nature walks, 10 to 20 minute lessons.",l:"Literature-based guides, “living books” lists, nature journals, copywork.",s:"“Charlotte Mason curriculum”, “living books list for history”",w:"Math. Most families add a separate math program."},
+ {n:"Unschooling",t:"Interest-led, unit studies, hands-on",f:"One topic (space, horses, cooking) covers many subjects; learning happens through projects and real life.",l:"Unit studies, project and kit-based programs, Montessori materials, library books and outings.",s:"“unschooling resources”, “homeschool unit study on [topic]”",w:"Worrying about gaps. Many families keep a light routine for math and reading, and a simple log shows how much learning really happens."}
+];
+var L="ABCD",ans=[],i=0,$=function(id){return document.getElementById(id)};
+var quiz=$("quiz"),res=$("result");
+function esc(x){return x.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function show(){
+ $("qcount").textContent="Question "+(i+1)+" of "+Q.length;
+ $("qbar").style.width=(i/Q.length*100)+"%";
+ var h=$("qtext");h.textContent=Q[i][0];
+ $("qopts").innerHTML=Q[i][1].map(function(o,k){return '<button type="button" class="opt'+(ans[i]===k?' sel':'')+'" data-k="'+k+'"><b>'+L[k]+'</b><span>'+esc(o)+'</span></button>'}).join("");
+ $("back").style.visibility=i?"visible":"hidden";
+}
+$("qopts").addEventListener("click",function(e){
+ var b=e.target.closest(".opt");if(!b)return;
+ ans[i]=+b.getAttribute("data-k");b.classList.add("sel");
+ setTimeout(function(){if(i<Q.length-1){i++;show();$("qtext").focus()}else finish()},180);
+});
+$("back").addEventListener("click",function(){if(i>0){i--;show();$("qtext").focus()}});
+function finish(){
+ var c=[0,0,0,0];ans.forEach(function(a){c[a]++});
+ var m=Math.max.apply(null,c),top=[];c.forEach(function(v,k){if(v===m)top.push(k)});
+ var names=top.map(function(k){return S[k].n});
+ var title,sum;
+ if(top.length===1){title="You lean "+S[top[0]].n;sum="Most of your answers were "+L[top[0]]+". Start by looking at "+S[top[0]].n+" curriculum, then mix in other styles where they fit a subject or a kid better.";}
+ else{title="You're a mix: "+names.slice(0,-1).join(", ")+" and "+names[names.length-1];sum="That's normal, and it has a name: eclectic. Pick each subject on its own, using whichever style fits that subject and that kid.";}
+ if(top.length===4){title="You're a true mix (eclectic)";}
+ $("rtitle").textContent=title;$("rsum").textContent=sum;
+ $("rcards").innerHTML=top.map(function(k){var s=S[k];return '<div class="card style"><h3>'+L[k]+' · '+s.n+'</h3><p class="tag">'+s.t+'</p><dl><dt>What it feels like</dt><dd>'+s.f+'</dd><dt>Look for</dt><dd>'+s.l+'</dd><dt>Try searching</dt><dd class="srch">'+s.s+'</dd><dt>Watch out for</dt><dd>'+s.w+'</dd></dl></div>'}).join("");
+ $("rbars").innerHTML=S.map(function(s,k){return '<div class="rb"><span>'+L[k]+' · '+s.n+'</span><span class="t"><i style="width:'+(c[k]/Q.length*100)+'%"></i></span><span class="n">'+c[k]+'</span></div>'}).join("");
+ $("askline").textContent="“My ___ grader loves ___ and struggles with ___. We lean toward a "+names.join(" / ")+" style, and our budget is about $___ for (subject). What did you love, and what would you not buy again?”";
+ quiz.hidden=true;res.hidden=false;$("rtitle").focus();window.scrollTo({top:res.offsetTop-20});
+ try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:"curriculum-quiz-result-"+top.map(function(k){return L[k]}).join(""),title:"Curriculum quiz finished",event:true})}catch(e){}
+}
+function msg(t){$("sharemsg").textContent=t}
+function copy(t,ok){if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){msg(ok)},function(){msg("Couldn't copy. Select the text and copy it by hand.")});else msg("Couldn't copy. Select the text and copy it by hand.")}
+$("copyask").addEventListener("click",function(){copy($("askline").textContent,"Copied. Fill in the blanks before you post.")});
+$("share").addEventListener("click",function(){var u="https://lessonpath.app/curriculum-quiz.html",d={title:"Homeschool curriculum quiz",text:"Which homeschool style fits your family? Free 2-minute quiz:",url:u};
+ if(navigator.share)navigator.share(d).catch(function(){});else copy(u,"Link copied. Paste it anywhere to share.")});
+$("restart").addEventListener("click",function(){ans=[];i=0;msg("");res.hidden=true;quiz.hidden=false;show();$("qtext").focus()});
+quiz.hidden=false;show();
+})();
+</script>
+
+</body></html>
