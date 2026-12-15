@@ -1,0 +1,51 @@
+name: Submit changed pages to IndexNow (Bing)
+
+# After each push to main, wait for GitHub Pages to publish that commit,
+# then tell IndexNow (Bing, Yandex, Seznam, Naver) which pages changed.
+# Run it by hand from the Actions tab to resubmit every page in sitemap.xml.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Wait for GitHub Pages to publish this commit
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            build=$(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq '.status + " " + .commit' 2>/dev/null || echo "unknown")
+            echo "Pages build: $build"
+            case "$build" in
+              "built ${{ github.sha }}") exit 0 ;;
+              "errored ${{ github.sha }}") echo "Pages build failed; skipping IndexNow"; exit 1 ;;
+              unknown) echo "Could not read Pages build status; waiting 2 minutes instead"; sleep 120; exit 0 ;;
+            esac
+            sleep 15
+          done
+          echo "Pages did not finish in 10 minutes; submitting anyway"
+
+      - name: Submit changed pages
+        if: github.event_name == 'push'
+        run: python3 scripts/indexnow.py "${{ github.event.before }}" "${{ github.sha }}"
+
+      - name: Submit every page in the sitemap
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 scripts/indexnow.py --all
