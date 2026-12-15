@@ -11,6 +11,7 @@
     function say(t, ok){ msg.textContent = t; msg.className = 'nl-msg ' + (ok ? 'ok' : 'err'); }
     function done(){
       f.reset(); say('Almost done! Check your inbox and tap the link to confirm.', true);
+      try { f.dispatchEvent(new CustomEvent('nl-done', { bubbles: true })); } catch(e){}
       if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'newsletter-signup-' + (f.getAttribute('data-source') || 'website'), title: 'Newsletter sign-up', event: true });
     }
     f.addEventListener('submit', function(e){
