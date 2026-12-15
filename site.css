@@ -29,3 +29,4 @@ nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-weight:700}na
 .rec-nudge ul{margin:8px 0 0;padding-left:20px;font-size:15px}.rec-nudge li{margin:3px 0}
 .rec-nudge a{font-weight:700}
 a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
+.site-foot footer .foot-err{flex-basis:100%;font-size:13px}.site-foot footer .foot-err a{text-decoration:underline}
