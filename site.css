@@ -39,5 +39,6 @@ a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
 .book{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;max-width:620px}
 .book img{width:130px;height:auto;flex:none;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.22)}.book div{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .book h3{margin:0;font-size:19px;line-height:1.25}.book p{margin:0;color:var(--sub);font-size:15px}.book .btn{padding:10px 18px}
+.bk-all{margin:12px 0 0;font-weight:800}
 .bk-age{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800;color:var(--sub)}
 @media (max-width:480px){.book{align-items:flex-start;gap:14px;padding:14px}.book img{width:96px}.book .btn{padding:10px 14px;font-size:15px}}
