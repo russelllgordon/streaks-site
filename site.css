@@ -30,3 +30,6 @@ nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-weight:700}na
 .rec-nudge a{font-weight:700}
 a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
 .site-foot footer .foot-err{flex-basis:100%;font-size:13px}.site-foot footer .foot-err a{text-decoration:underline}
+/* Navy notice box: "For parents" on kids-worksheets.html, printed workbooks on printables.html */
+.callout{margin:14px 0 0;padding:14px 18px;border-radius:14px;background:#1F2D4D;border:1px solid #1F2D4D;color:#fff}.callout a{color:#FFC48F;font-weight:700}
+@media (prefers-color-scheme:dark){.callout{background:#28406F;border-color:#3D5A94}}
