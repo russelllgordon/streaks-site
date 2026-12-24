@@ -1,5 +1,5 @@
-/* Lessonpath kids' library: email offer for bundles and subscriber extras.
-   Single packs always download freely. Bundles and a few extras are for newsletter subscribers.
+/* Lessonpath kids' library: email offer for starter sets and subscriber extras.
+   Single packs always download freely. Starter sets (about 20 favorite pages per subject) and a few extras are for newsletter subscribers.
    After someone confirms their email (newsletter-confirmed.html) or says they're already subscribed,
    this browser keeps one small note, localStorage "lp_unlocked" = "1". It holds no email or personal info.
    Load before newsletter.js (both deferred) so newsletter.js wires up the pop-up's form. */
@@ -23,7 +23,7 @@
     + '<form class="nl-form" novalidate><label for="lpg-email" class="vh">Email address</label>'
     + '<div class="nl-row"><input id="lpg-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" required><button type="submit" class="btn primary">Send it to me</button></div>'
     + '<input class="nl-hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true"><p class="nl-msg" role="status" aria-live="polite"></p>'
-    + '<p class="lpg-after" hidden>Already confirmed your email before, maybe on another device? <button type="button" class="lpg-un">Unlock my bundles here</button></p>'
+    + '<p class="lpg-after" hidden>Already confirmed your email before, maybe on another device? <button type="button" class="lpg-un">Unlock my starter sets here</button></p>'
     + '<p class="note">Free. One short email every other week with a new free pack, unsubscribe anytime. <a href="privacy.html#newsletter">How we handle your email</a>.</p></form>'
     + '<button type="button" class="lpg-no">No thanks</button></div>';
   document.body.appendChild(box);
@@ -53,7 +53,7 @@
     if (!box.hidden) { var f = pending; close(); if (f) location.href = f; }
   });
 
-  // Gated buttons: bundles and subscriber extras.
+  // Gated buttons: starter sets and subscriber extras.
   function render(){
     var u = unlocked();
     document.querySelectorAll('a.gate').forEach(function(a){
@@ -68,7 +68,7 @@
     open({ kicker: 'Free for subscribers', title: a.getAttribute('data-title'), text: a.getAttribute('data-text') || 'Join the free Lessonpath newsletter and it\'s yours. Confirm your email and the download opens.', source: a.getAttribute('data-source') || 'gate', file: a.getAttribute('data-file') });
   });
 
-  // After a free pack download: offer that subject's bundle, at most once per visit.
+  // After a free pack download: offer that subject's starter set, at most once per visit.
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('.pcard a[download]');
     if (!a || unlocked() || get(window.sessionStorage, SEEN)) return;
@@ -78,8 +78,8 @@
     if (!sec) return;
     set(window.sessionStorage, SEEN, '1');
     setTimeout(function(){
-      open({ kicker: 'Your pack is downloading', title: 'Want ' + sec.getAttribute('data-bundle-name') + ' in one PDF?',
-        text: 'Get every ' + sec.getAttribute('data-bundle-short') + ' pack in one download (' + sec.getAttribute('data-bundle-pages') + ' pages), plus a new free pack every two weeks by email.',
+      open({ kicker: 'Your pack is downloading', title: 'Want our free ' + sec.getAttribute('data-bundle-short') + ' starter set?',
+        text: 'Get ' + sec.getAttribute('data-bundle-pages') + ' of our favorite ' + sec.getAttribute('data-bundle-short') + ' pages in one PDF, plus a new free pack every two weeks by email.',
         source: 'pack-popup-' + sec.getAttribute('data-bundle'), file: null });
     }, 900);
   });
