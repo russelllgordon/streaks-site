@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# Newsletter starter sets: subscriber gift, keep out of search results
+Disallow: /printables/kids/starters/
 
 Sitemap: https://lessonpath.app/sitemap.xml
