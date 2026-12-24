@@ -39,5 +39,14 @@ a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
 .book{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
 .book img{width:84px;height:auto;flex:none;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.2)}.book div{display:flex;flex-direction:column;gap:6px;align-items:flex-start;align-self:stretch}
 .book h3{margin:0;font-size:17px;line-height:1.25}.book p{margin:0;color:var(--sub);font-size:14px;line-height:1.45}.book .btn{padding:8px 14px;font-size:14px;border-radius:11px;margin-top:auto}
-.bk-all{margin:12px 0 0;font-weight:800}
+.bk-all{margin:18px 0 0;font-weight:800;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+.amz,.amz img{display:block;width:210px;height:auto}
 .bk-age{font-size:12.5px;font-weight:800;color:var(--sub);line-height:1.3}
+/* Navy shelf of covers: printables.html, newsletter-confirmed.html */
+.shelf{background:#1F2D4D;border:1px solid #1F2D4D;color:#fff;border-radius:18px;padding:22px 24px 24px;margin:18px 0 0}.shelf h2{margin:0 0 4px;color:#fff}.shelf p{margin:0;color:#D9E0EE;font-size:16px}
+.shrow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 18px;margin-top:18px}
+.sh{color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.3}.sh img{width:104px;height:auto;border-radius:5px;box-shadow:0 4px 14px rgba(0,0,0,.4);margin-bottom:8px}
+.sh b{text-decoration:underline;color:#FFC48F}.sh span{font-size:13.5px;color:#D9E0EE}
+.shft{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;margin-top:24px}.shft>a:last-child{color:#FFC48F;font-weight:800}
+@media (max-width:600px){.shrow{grid-template-columns:1fr 1fr}.shelf{padding:18px}}
+@media (prefers-color-scheme:dark){.shelf{border-color:#3D5A94}}
