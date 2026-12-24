@@ -44,9 +44,13 @@ a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
 .bk-age{font-size:12.5px;font-weight:800;color:var(--sub);line-height:1.3}
 /* Navy shelf of covers: printables.html, newsletter-confirmed.html */
 .shelf{background:#1F2D4D;border:1px solid #1F2D4D;color:#fff;border-radius:18px;padding:22px 24px 24px;margin:18px 0 0}.shelf h2{margin:0 0 4px;color:#fff}.shelf p{margin:0;color:#D9E0EE;font-size:16px}
-.shrow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 18px;margin-top:18px}
+.shgs{display:grid;grid-template-columns:3fr 1fr;margin-top:20px}.shg{display:flex;flex-direction:column;align-items:flex-start}.shg+.shg{border-left:1px solid #54658C;padding-left:24px}.shg h3{margin:0;color:#fff;font-size:19px;line-height:1.25}.shelf .shg p{font-size:14.5px}
+.shrow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 18px;margin:14px 0 20px;width:100%}.shg+.shg .shrow{grid-template-columns:1fr}.shg .amz,.shg .etsy-shop{margin-top:auto}
+.etsy-shop{display:inline-block;background:#EE8436;color:#1F2D4D;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;border-radius:10px;padding:11px 16px;white-space:nowrap}.etsy-shop:hover{background:#FFA25C}
+.stores{display:flex;flex-wrap:wrap;gap:18px 56px;margin-top:20px}.stores>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.stores>div>a:not(.etsy-shop){font-weight:800}
 .sh{color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.3}.sh img{width:104px;height:auto;border-radius:5px;box-shadow:0 4px 14px rgba(0,0,0,.4);margin-bottom:8px}
 .sh b{text-decoration:underline;color:#FFC48F}.sh span{font-size:13.5px;color:#D9E0EE}
-.shft{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;margin-top:24px}.shft>a:last-child{color:#FFC48F;font-weight:800}
+.shelf .shft{margin-top:22px}.shft a{color:#FFC48F;font-weight:800}
+@media (max-width:760px){.shgs{grid-template-columns:1fr;gap:24px}.shg+.shg{border-left:0;border-top:1px solid #54658C;padding:22px 0 0}}
 @media (max-width:600px){.shrow{grid-template-columns:1fr 1fr}.shelf{padding:18px}}
 @media (prefers-color-scheme:dark){.shelf{border-color:#3D5A94}}
