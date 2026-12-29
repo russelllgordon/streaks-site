@@ -41,6 +41,7 @@ a.rec-why{display:block;margin-top:4px;font-size:14px;font-weight:700}
 .book h3{margin:0;font-size:17px;line-height:1.25}.book p{margin:0;color:var(--sub);font-size:14px;line-height:1.45}.book .btn{padding:8px 14px;font-size:14px;border-radius:11px;margin-top:auto}
 .bk-all{margin:18px 0 0;font-weight:800;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
 .amz,.amz img{display:block;width:210px;height:auto}
+.bk-grp{margin:22px 0 -4px;font-size:18px}
 .bk-age{font-size:12.5px;font-weight:800;color:var(--sub);line-height:1.3}
 /* Navy box: shelf of covers on newsletter-confirmed.html, two store cards (.stc) on printables.html */
 .shelf{background:#1F2D4D;border:1px solid #1F2D4D;color:#fff;border-radius:18px;padding:22px 24px 24px;margin:18px 0 0}.shelf h2{margin:0 0 4px;color:#fff}.shelf p{margin:0;color:#D9E0EE;font-size:16px}
